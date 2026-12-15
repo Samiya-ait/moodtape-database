@@ -4,7 +4,7 @@ CREATE TABLE playlists(
   name VARCHAR (50) NOT NULL,
   creator_username VARCHAR (50) NOT NULL,
   mood ENUM('study','gym','chill','road_trip','party') NOT NULL,
-  visibility ENUM('Publique','privée') DEFAULT ('Publique') NOT NULL,
+  visibility BOOLEAN NOT NULL DEFAULT TRUE,
   created_at DATE DEFAULT ( CURRENT_DATE())
 );
 
